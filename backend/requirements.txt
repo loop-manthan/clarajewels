@@ -1,0 +1,12 @@
+fastapi[standard]
+sqlalchemy
+asyncpg
+alembic
+pydantic[email]
+pydantic-settings
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+httpx
+authlib
+razorpay
